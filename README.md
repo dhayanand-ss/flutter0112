@@ -1,20 +1,28 @@
-This was created during Diwali holidays and it worked fine
+# Flutter Firestore CRUD App
 
+A Flutter application demonstrating CRUD operations using Firebase Cloud Firestore. Manage a product catalog with name and price fields through a Material Design interface.
 
+## Features
 
-# flutter01
+- Add new products with name and price
+- View all products in a real-time list (StreamBuilder)
+- Edit existing product details
+- Delete products
+- Bottom sheet forms for create/update operations
 
-A new Flutter project.
+## Tech Stack
+
+- Flutter (Dart)
+- Firebase Cloud Firestore
+- Material Design
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+```bash
+git clone https://github.com/dhayanand-ss/flutter0112.git
+cd flutter0112
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
-
-For help getting started with Flutter, view our
-[online documentation](https://flutter.dev/docs), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Configure Firebase by adding `google-services.json` (Android) or `GoogleService-Info.plist` (iOS).
